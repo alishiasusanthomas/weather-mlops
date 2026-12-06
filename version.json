@@ -1,9 +1,9 @@
 {
-  "version": "20261205",
-  "trained_on": "2026-12-05 11:42:14",
-  "git_sha": "5e2a6c1",
-  "rmse_technopark": 0.0855,
-  "rmse_thampanoor": 0.0915,
-  "mae_technopark": 0.0671,
-  "mae_thampanoor": 0.0737
+  "version": "20261206",
+  "trained_on": "2026-12-06 11:37:33",
+  "git_sha": "5a8492f",
+  "rmse_technopark": 0.0879,
+  "rmse_thampanoor": 0.0914,
+  "mae_technopark": 0.0689,
+  "mae_thampanoor": 0.0741
 }
